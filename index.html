@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Резюме - Муска Андрій</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div style="text-align: right; margin-bottom: 20px;">
+            <button id="theme-toggle" style="cursor: pointer; padding: 5px 15px; border-radius: 6px; border: 1px solid #30363d; background: #21262d; color: #c9d1d9;">Змінити тему</button>
+        </div>
+
+        <header>
+            <h1>Муска Андрій</h1>
+            <p>Студент Національного університету "Львівська політехніка"</p>
+            <p>
+                Email: <a href="mailto:andrii.muska.kb.2024@lpnu.ua">andrii.muska.kb.2024@lpnu.ua</a>
+            </p>
+        </header>
+
+        <section>
+            <h2>Про себе</h2>
+            <p>Студент факультету кібербезпеки, який поєднує навчання з активним розвитком у сфері інформаційних технологій. Окрім навчання, професійно цікавлюся кіберспортом.</p>
+            <p><em>"Єдиний спосіб дізнатися — це спробувати"</em></p>
+        </section>
+
+        <section id="comments-section">
+            <h2>Відгуки роботодавців</h2>
+            <div id="comments-container" style="margin-top: 10px;">Завантаження...</div>
+        </section>
+
+        <section>
+            <h2>Освіта</h2>
+            <p>Студент Національного університету "Львівська політехніка" (2024 — дотепер).</p>
+        </section>
+
+        <section>
+            <h2>Навички</h2>
+            <p><strong>Технічні навички:</strong></p>
+            <ul>
+                <li>Основи мережевих протоколів, адміністрування Linux.</li>
+                <li>Базовий рівень Python та HTML.</li>
+            </ul>
+            <p><strong>Soft Skills:</strong></p>
+            <ul>
+                <li>Стресостійкість та швидка реакція.</li>
+                <li>Комунікація під час матчів.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Кіберспортивна діяльність (CS2)</h2>
+            <ul>
+                <li><strong>Турнір:</strong> ESEA Intermediate.</li>
+                <li><strong>Команда:</strong> Egoisto.</li>
+                <li><strong>Роль:</strong> Снайпер (AWPer).</li>
+                <li><strong>Результат:</strong> 4-те місце.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Знання мов</h2>
+            <ul>
+                <li>Українська — Рідна</li>
+                <li>Англійська — Рівень B1</li>
+            </ul>
+        </section>
+
+        <footer id="info-footer" style="margin-top: 30px; border-top: 1px solid #30363d; padding-top: 15px; font-size: 0.8rem; color: #8b949e;">
+            <p><strong>Система:</strong> <span id="storage-data"></span></p>
+        </footer>
+    </div>
+
+    <div id="feedback-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 style="margin-top: 0;">Зворотній зв'язок</h2>
+            <form action="https://formspree.io/f/mlgoaaen" method="POST">
+                <input type="text" name="name" placeholder="Ваше ім'я" required>
+                <input type="email" name="email" placeholder="Ваш Email" required>
+                <input type="tel" name="phone" placeholder="Номер телефону" required>
+                <textarea name="message" placeholder="Повідомлення" rows="4"></textarea>
+                <button type="submit" class="submit-btn">Відправити</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
